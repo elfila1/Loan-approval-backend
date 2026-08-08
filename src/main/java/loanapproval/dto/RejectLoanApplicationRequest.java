@@ -1,0 +1,22 @@
+package loanapproval.dto;
+
+import loanapproval.model.RejectionReason;
+
+import jakarta.validation.constraints.NotNull;
+
+public class RejectLoanApplicationRequest {
+
+    @NotNull
+    private RejectionReason reason;
+
+    public RejectLoanApplicationRequest() {
+    }
+
+    public RejectionReason getReason() {
+        return reason;
+    }
+
+    public void setReason(RejectionReason reason) {
+        this.reason = reason;
+    }
+}
